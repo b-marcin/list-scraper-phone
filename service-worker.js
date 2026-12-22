@@ -1,5 +1,5 @@
-const cacheName = 'list-scraper-phone-6f8154c9dea32fb176bb4b0bef19a4d7d0e3b3fd4fccc09833de1f454e6fbe4c';
-const assets = ["./index.html","./manifest.webmanifest","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./favicon-32.png","./assets/index-BkITZlys.css","./assets/index-u_BiF85j.js","./assets/manifest-h5mFo10D.webmanifest","./assets/xlsx-Bv_pSZNU.js"];
+const cacheName = 'list-scraper-phone-a276dd6b6dbdf80236daed868ff2536cd77cb13722e9439546c93d6847014b81';
+const assets = ["./index.html","./manifest.webmanifest","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./favicon-32.png","./assets/index-7vlISk-r.js","./assets/index-BkITZlys.css","./assets/manifest-h5mFo10D.webmanifest","./assets/xlsx-Bv_pSZNU.js"];
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
